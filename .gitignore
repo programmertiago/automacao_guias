@@ -1,0 +1,9 @@
+# Ignorar ficheiros temporários e de compilação
+__pycache__/
+build/
+dist/
+*.spec
+
+# Ignorar o executável e a base de dados
+*.exe
+base_de_dados.xlsx
